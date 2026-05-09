@@ -87,12 +87,34 @@ Output is in `dist/`.
 
 ## Deploy (Vercel / Netlify)
 
-1. Push this repo to GitHub.
-2. Import the project in Vercel or Netlify.
-3. **Environment variables:** add `VITE_EMAILJS_PUBLIC_KEY`, `VITE_EMAILJS_SERVICE_ID`, and `VITE_EMAILJS_TEMPLATE_ID` (see **EmailJS** above) *before* or with your first production build.
-4. Build command: `npm run build`
-5. Output / publish directory: `dist`
-6. Redeploy whenever you change env vars so Vite picks them up.
+The repo includes **`vercel.json`** and **`netlify.toml`** so the host runs `npm run build` and publishes **`dist/`**.
+
+### Option A — GitHub + dashboard (recommended)
+
+1. Create a new repository on [GitHub](https://github.com/new) (e.g. `portfolio`), **without** adding a README (this folder already has one).
+2. In PowerShell at the project root:
+
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/portfolio.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+   Use your real GitHub username and repo name in the URL.
+
+3. **Vercel:** [vercel.com/new](https://vercel.com/new) → **Import** the repo → confirm **Build Command** `npm run build` and **Output** `dist` → **Deploy**.
+4. **Netlify:** [app.netlify.com](https://app.netlify.com/) → **Add new site** → **Import an existing project** → same build/output as above.
+
+5. **Environment variables:** add `VITE_EMAILJS_PUBLIC_KEY`, `VITE_EMAILJS_SERVICE_ID`, and `VITE_EMAILJS_TEMPLATE_ID` (see **EmailJS**) for **Production**, then **Redeploy** so Vite embeds them.
+
+### Option B — Vercel CLI (from this folder)
+
+```bash
+npx vercel login
+npx vercel --prod
+```
+
+The CLI will prompt to link the folder to a Vercel project. Add the same three env vars in the Vercel project settings afterward if you need the contact form on production.
 
 ## Repository layout
 
