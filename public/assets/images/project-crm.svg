@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="crm-a" x1="40" y1="40" x2="600" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="crm-b" x1="120" y1="80" x2="520" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="28" fill="url(#crm-a)"/>
+  <circle cx="520" cy="72" r="96" fill="url(#crm-b)" opacity="0.55"/>
+  <rect x="56" y="220" width="528" height="112" rx="18" fill="#0f172a" fill-opacity="0.55" stroke="rgba(148,163,184,0.22)" stroke-width="1"/>
+  <rect x="72" y="240" width="140" height="72" rx="14" fill="rgba(56,189,248,0.22)"/>
+  <rect x="228" y="248" width="96" height="14" rx="7" fill="rgba(248,250,252,0.35)"/>
+  <rect x="228" y="274" width="220" height="12" rx="6" fill="rgba(148,163,184,0.25)"/>
+  <rect x="472" y="246" width="92" height="38" rx="12" fill="rgba(168,85,247,0.35)"/>
+</svg>

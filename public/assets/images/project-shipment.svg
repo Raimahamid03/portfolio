@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="ship-a" x1="80" y1="20" x2="560" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#422006"/>
+    </linearGradient>
+    <linearGradient id="ship-b" x1="300" y1="60" x2="580" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="28" fill="url(#ship-a)"/>
+  <ellipse cx="440" cy="140" rx="140" ry="90" fill="url(#ship-b)" opacity="0.85"/>
+  <path d="M92 244h456v102H92z" fill="#020617" fill-opacity="0.42" stroke="rgba(148,163,184,0.2)" stroke-width="1"/>
+  <path d="M116 268h120v54H116zm148 0h96v54H264zm124 0h148v54H388z" fill="rgba(56,189,248,0.18)" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>
+  <circle cx="176" cy="226" r="10" fill="#38bdf8"/>
+  <circle cx="312" cy="226" r="10" fill="#fbbf24"/>
+  <circle cx="462" cy="226" r="10" fill="#a855f7"/>
+</svg>

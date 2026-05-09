@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Raima Hamid — Full-Stack .NET & Angular Developer building enterprise CRM, APIs, reporting solutions, and polished web experiences."
+    />
+    <meta name="theme-color" content="#0b0f19" />
+    <meta property="og:title" content="Raima Hamid | Full-Stack .NET & Angular Developer" />
+    <meta
+      property="og:description"
+      content="Enterprise applications, REST APIs, Angular frontends, SQL Server craftsmanship — Pakistan."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-domain.vercel.app" />
+    <title>Raima Hamid | Full-Stack .NET & Angular Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Raima Hamid",
+        "jobTitle": "Full-Stack .NET & Angular Developer",
+        "email": "mailto:raimahamid23@gmail.com",
+        "address": { "@type": "PostalAddress", "addressCountry": "PK" },
+        "url": "https://your-domain.vercel.app",
+        "knowsAbout": [
+          "ASP.NET MVC",
+          "Angular",
+          "SQL Server",
+          "REST APIs",
+          "Enterprise software"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Loading gate -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader-inner">
+        <span class="loader-mark">RH</span>
+        <div class="loader-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+    </div>
+
+    <!-- Scroll progress -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Soft cursor glow (desktop / fine pointer) -->
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="shell header-inner">
+        <a class="brand magnetic" href="#home" data-magnetic>
+          <span class="brand-mark">RH</span>
+          <span class="brand-name">Raima Hamid</span>
+        </a>
+        <nav class="nav-desktop" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#certifications">Certs</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button
+            type="button"
+            class="theme-toggle magnetic"
+            id="theme-toggle"
+            aria-label="Toggle light and dark theme"
+            data-magnetic
+          >
+            <span class="theme-icon theme-icon-sun" aria-hidden="true"></span>
+            <span class="theme-icon theme-icon-moon" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <nav aria-label="Mobile primary">
+          <ul class="mobile-nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <canvas id="particles" class="particles-canvas" aria-hidden="true"></canvas>
+
+    <div class="ambient">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section class="section hero" id="home">
+        <div class="shell hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              Available for impactful engineering roles
+            </p>
+            <h1 class="hero-title">
+              Full-Stack <span class="text-gradient">.NET &amp; Angular</span>
+              Developer
+            </h1>
+            <p class="hero-lead">
+              Building scalable enterprise applications, APIs, CRM systems, reporting solutions, and modern web
+              experiences — with calm precision and human-centered polish.
+            </p>
+            <p class="hero-typed-wrap reveal" aria-live="polite">
+              <span class="hero-typed-label">Currently crafting:</span>
+              <span id="typed-roles" class="typed-target"></span>
+            </p>
+            <div class="hero-actions reveal">
+              <a class="btn btn-primary magnetic" href="/assets/resume/Raima-Hamid-Resume.pdf" download data-magnetic>
+                Download Resume
+              </a>
+              <a class="btn btn-ghost magnetic" href="#contact" data-magnetic>Contact Me</a>
+              <a class="btn btn-outline magnetic" href="#projects" data-magnetic>View Projects</a>
+            </div>
+            <ul class="social-row reveal" aria-label="Social profiles">
+              <li>
+                <a class="social-link magnetic" href="https://github.com/Raimahamid03" target="_blank" rel="noopener noreferrer" data-magnetic aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.43 7.86 10.96.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.72 1.26 3.38.96.1-.75.41-1.26.74-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 6.08 0 0 1 3.16-.43c1.07.01 2.15.15 3.16.43 2.21-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.77.12 3.06.74.81 1.18 1.83 1.18 3.09 0 5.42-2.69 6.39-5.26 6.67.42.36.8 1.08.8 2.18 0 1.57-.01 2.84-.01 3.23 0 .31.21.68.8.56A10.51 10.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="social-link magnetic" href="https://www.linkedin.com/in/raimahamid23" target="_blank" rel="noopener noreferrer" data-magnetic aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5ZM.5 8h4V23h-4V8Zm7.5 0h3.84v2.05h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.07c0-1.45-.03-3.31-2.02-3.31-2.02 0-2.33 1.58-2.33 3.21V23h-4V8Z"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="social-link magnetic" href="mailto:raimahamid23@gmail.com" data-magnetic aria-label="Email">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z"/></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="hero-visual reveal">
+            <div class="hero-card glass-card">
+              <div class="hero-avatar">
+                <div class="hero-avatar-ring"></div>
+                <img
+                  src="/assets/images/profile-placeholder.svg"
+                  alt="Stylized developer portrait placeholder for Raima Hamid"
+                  width="280"
+                  height="320"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="hero-card-footer">
+                <span class="pill pill-live">Enterprise delivery</span>
+                <span class="pill">Bahauddin Zakariya University · BS IT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section about" id="about">
+        <div class="shell">
+          <header class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>About</p>
+            <h2 class="section-title">Systems that scale — interfaces that feel effortless.</h2>
+            <p class="section-blurb">
+              Raima Hamid is a Full-Stack .NET &amp; Angular Developer with about two years of hands-on experience
+              building enterprise-level systems including CRM, Sales, Purchase, Shipment, HRM, Reporting, and healthcare
+              applications.
+            </p>
+          </header>
+          <div class="about-grid">
+            <article class="glass-card about-card reveal">
+              <h3>Professional focus</h3>
+              <p>
+                Across two years of shipping production software, I have stayed passionate about enterprise systems and
+                scalable applications — from resilient backends to Angular experiences that stay crisp under real-world
+                load.
+              </p>
+              <ul class="about-tags">
+                <li>ASP.NET MVC</li>
+                <li>SQL Server</li>
+                <li>REST APIs</li>
+                <li>Angular</li>
+                <li>Reporting</li>
+                <li>Performance</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section experience" id="experience">
+        <div class="shell">
+          <header class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Experience</p>
+            <h2 class="section-title">Where craft meets enterprise momentum.</h2>
+          </header>
+          <div class="timeline">
+            <article class="timeline-item glass-card reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-body">
+                <header class="timeline-head">
+                  <div>
+                    <h3>Software Developer · Full-Stack .NET &amp; Angular</h3>
+                    <p class="timeline-meta">Fast Track Innovation Pvt Ltd · Karachi, Pakistan</p>
+                  </div>
+                  <span class="timeline-date">June 2025 – Present</span>
+                </header>
+                <ul class="timeline-list">
+                  <li>Built enterprise CRM systems end-to-end.</li>
+                  <li>Developed Sales, Purchase, and Shipment modules.</li>
+                  <li>Created RESTful APIs with clean contracts.</li>
+                  <li>SQL Server optimization &amp; resilient querying.</li>
+                  <li>Role-based access systems &amp; reporting dashboards.</li>
+                  <li>Angular frontend integration &amp; Agile/Scrum collaboration.</li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-item glass-card reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-body">
+                <header class="timeline-head">
+                  <div>
+                    <h3>Software Developer Intern</h3>
+                    <p class="timeline-meta">HelloGP · Adelaide, Australia</p>
+                  </div>
+                  <span class="timeline-date">July 2024 – March 2025</span>
+                </header>
+                <ul class="timeline-list">
+                  <li>Healthcare application features &amp; integrations.</li>
+                  <li>ASP.NET MVC backend development.</li>
+                  <li>SQL integrations &amp; CRUD workflows.</li>
+                  <li>Debugging production issues with urgency.</li>
+                  <li>Agile collaboration across distributed teams.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section skills" id="skills">
+        <div class="shell">
+          <header class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Skills</p>
+            <h2 class="section-title">Precision tooling — orchestrated for delivery.</h2>
+          </header>
+          <div class="skills-grid">
+            <article class="glass-card skill-group reveal">
+              <h3 class="skill-group-title">Backend</h3>
+              <ul class="skill-bars">
+                <li data-skill="95"><span class="skill-name">ASP.NET MVC</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+                <li data-skill="88"><span class="skill-name">ADO.NET</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+                <li data-skill="92"><span class="skill-name">REST APIs</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+                <li data-skill="94"><span class="skill-name">SQL Server</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+                <li data-skill="90"><span class="skill-name">Stored Procedures</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+                <li data-skill="91"><span class="skill-name">Dynamic SQL</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+              </ul>
+            </article>
+            <article class="glass-card skill-group reveal">
+              <h3 class="skill-group-title">Frontend</h3>
+              <ul class="skill-bars">
+                <li data-skill="93"><span class="skill-name">Angular</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+                <li data-skill="90"><span class="skill-name">HTML5</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+                <li data-skill="88"><span class="skill-name">CSS3</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+                <li data-skill="85"><span class="skill-name">JavaScript</span><span class="skill-track"><span class="skill-fill"></span></span></li>
+              </ul>
+            </article>
+            <article class="glass-card skill-group reveal">
+              <h3 class="skill-group-title">Tools &amp; practices</h3>
+              <ul class="skill-icons">
+                <li><span class="chip-glow">Git</span></li>
+                <li><span class="chip-glow">Agile / Scrum</span></li>
+                <li><span class="chip-glow">Query optimization</span></li>
+                <li><span class="chip-glow">Debugging</span></li>
+                <li><span class="chip-glow">Reporting systems</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section projects" id="projects">
+        <div class="shell">
+          <header class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Projects</p>
+            <h2 class="section-title">Selected enterprise builds.</h2>
+            <p class="section-blurb">Premium interactions — crafted with clarity, security, and measurable outcomes.</p>
+          </header>
+          <div class="project-grid">
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="/assets/images/project-crm.svg" alt="" loading="lazy" decoding="async" width="640" height="400" />
+                <div class="project-overlay"></div>
+              </div>
+              <div class="project-body glass-panel">
+                <h3>Enterprise CRM System</h3>
+                <ul class="feature-list">
+                  <li>Customer management</li>
+                  <li>Vendor management</li>
+                  <li>Role-based access</li>
+                  <li>Reports &amp; analytics</li>
+                  <li>REST APIs</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="btn btn-sm btn-primary magnetic" href="#contact" data-magnetic>Live demo</a>
+                  <a class="btn btn-sm btn-outline magnetic" href="https://github.com/Raimahamid03" target="_blank" rel="noopener noreferrer" data-magnetic>GitHub</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="/assets/images/project-sales.svg" alt="" loading="lazy" decoding="async" width="640" height="400" />
+                <div class="project-overlay"></div>
+              </div>
+              <div class="project-body glass-panel">
+                <h3>Sales &amp; Purchase Management</h3>
+                <ul class="feature-list">
+                  <li>Invoice tracking</li>
+                  <li>Order lifecycle</li>
+                  <li>Reporting dashboards</li>
+                  <li>SQL optimization</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="btn btn-sm btn-primary magnetic" href="#contact" data-magnetic>Live demo</a>
+                  <a class="btn btn-sm btn-outline magnetic" href="https://github.com/Raimahamid03" target="_blank" rel="noopener noreferrer" data-magnetic>GitHub</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="/assets/images/project-shipment.svg" alt="" loading="lazy" decoding="async" width="640" height="400" />
+                <div class="project-overlay"></div>
+              </div>
+              <div class="project-body glass-panel">
+                <h3>Shipment Management Module</h3>
+                <ul class="feature-list">
+                  <li>Shipment tracking</li>
+                  <li>Order management</li>
+                  <li>Real-time reporting</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="btn btn-sm btn-primary magnetic" href="#contact" data-magnetic>Live demo</a>
+                  <a class="btn btn-sm btn-outline magnetic" href="https://github.com/Raimahamid03" target="_blank" rel="noopener noreferrer" data-magnetic>GitHub</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="/assets/images/project-health.svg" alt="" loading="lazy" decoding="async" width="640" height="400" />
+                <div class="project-overlay"></div>
+              </div>
+              <div class="project-body glass-panel">
+                <h3>Healthcare Management Platform</h3>
+                <ul class="feature-list">
+                  <li>Patient workflows</li>
+                  <li>CRUD operations</li>
+                  <li>Secure healthcare modules</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="btn btn-sm btn-primary magnetic" href="#contact" data-magnetic>Live demo</a>
+                  <a class="btn btn-sm btn-outline magnetic" href="https://github.com/Raimahamid03" target="_blank" rel="noopener noreferrer" data-magnetic>GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section services" id="services">
+        <div class="shell">
+          <header class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Services</p>
+            <h2 class="section-title">Partnerships anchored in reliability.</h2>
+          </header>
+          <div class="service-grid">
+            <article class="glass-card service-card reveal magnetic" data-magnetic>
+              <h3>Full-stack web development</h3>
+              <p>Angular plus .NET stacks tuned for maintainability.</p>
+            </article>
+            <article class="glass-card service-card reveal magnetic" data-magnetic>
+              <h3>Enterprise software solutions</h3>
+              <p>CRM modules, operational pipelines, and integrations.</p>
+            </article>
+            <article class="glass-card service-card reveal magnetic" data-magnetic>
+              <h3>REST API development</h3>
+              <p>Stable contracts, versioning discipline, and observability.</p>
+            </article>
+            <article class="glass-card service-card reveal magnetic" data-magnetic>
+              <h3>SQL database design</h3>
+              <p>Schemas, indexing strategy, and resilient queries.</p>
+            </article>
+            <article class="glass-card service-card reveal magnetic" data-magnetic>
+              <h3>Reporting dashboards</h3>
+              <p>Executive-ready visuals grounded in trustworthy data.</p>
+            </article>
+            <article class="glass-card service-card reveal magnetic" data-magnetic>
+              <h3>Angular frontend development</h3>
+              <p>Interactive UI with accessibility baked in.</p>
+            </article>
+            <article class="glass-card service-card reveal magnetic" data-magnetic>
+              <h3>Performance optimization</h3>
+              <p>Profiling, SQL tuning, and meaningful latency wins.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section class="section certifications" id="certifications">
+        <div class="shell">
+          <header class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Certifications</p>
+            <h2 class="section-title">Learning momentum — displayed quietly.</h2>
+          </header>
+          <div class="cert-row">
+            <article class="glass-card cert-card reveal">
+              <span class="cert-icon" aria-hidden="true">◇</span>
+              <h3>Front-End Development Training</h3>
+              <p>Modern UI foundations &amp; disciplined implementation.</p>
+            </article>
+            <article class="glass-card cert-card reveal">
+              <span class="cert-icon" aria-hidden="true">◇</span>
+              <h3>Enterprise Application Development</h3>
+              <p>Patterns for scalable business systems.</p>
+            </article>
+            <article class="glass-card cert-card reveal">
+              <span class="cert-icon" aria-hidden="true">◇</span>
+              <h3>ASP.NET &amp; SQL Server Experience</h3>
+              <p>Deep backend literacy across real deliveries.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section contact" id="contact">
+        <div class="shell contact-shell">
+          <div class="contact-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Contact</p>
+            <h2 class="section-title">Let’s engineer something memorable.</h2>
+            <p class="section-blurb">
+              Tell me about your roadmap — CRM expansions, reporting overhauls, or Angular rejuvenation. Replies are
+              thoughtful and prompt.
+            </p>
+            <ul class="contact-details">
+              <li>
+                <span class="detail-label">Email</span>
+                <a href="mailto:raimahamid23@gmail.com">raimahamid23@gmail.com</a>
+              </li>
+              <li>
+                <span class="detail-label">Location</span>
+                <span>Pakistan</span>
+              </li>
+            </ul>
+          </div>
+          <form class="glass-card contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <label class="field">
+                <span>Name</span>
+                <input type="text" name="user_name" autocomplete="name" required placeholder="Your name" />
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="user_email" autocomplete="email" required placeholder="you@company.com" />
+              </label>
+            </div>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="5" required placeholder="Share goals, timelines, and stack details."></textarea>
+            </label>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary magnetic btn-full" data-magnetic>Send message</button>
+            <p class="form-hint" id="emailjs-hint"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div class="footer-brand">
+          <span class="brand-mark">RH</span>
+          <div>
+            <strong>Raima Hamid</strong>
+            <p>Full-Stack .NET &amp; Angular Developer · Pakistan</p>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <ul class="social-row footer-social" aria-label="Social">
+          <li>
+            <a href="https://github.com/Raimahamid03" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.43 7.86 10.96.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.72 1.26 3.38.96.1-.75.41-1.26.74-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 6.08 0 0 1 3.16-.43c1.07.01 2.15.15 3.16.43 2.21-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.77.12 3.06.74.81 1.18 1.83 1.18 3.09 0 5.42-2.69 6.39-5.26 6.67.42.36.8 1.08.8 2.18 0 1.57-.01 2.84-.01 3.23 0 .31.21.68.8.56A10.51 10.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/raimahamid23" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5ZM.5 8h4V23h-4V8Zm7.5 0h3.84v2.05h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.07c0-1.45-.03-3.31-2.02-3.31-2.02 0-2.33 1.58-2.33 3.21V23h-4V8Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:raimahamid23@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="shell footer-bottom">
+        <p>© <span id="year"></span> Raima Hamid. Crafted with precision.</p>
+        <a class="footer-top magnetic" href="#home" data-magnetic>Back to top</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
